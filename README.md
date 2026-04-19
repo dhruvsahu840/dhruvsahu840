@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm Dhruv Sahu 👋
 
-<!--
-**dhruvsahu840/dhruvsahu840** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer | Next.js | Node.js | MongoDB  
+📍 India  
 
-Here are some ideas to get you started:
+I’m a passionate developer focused on building real-world web applications with clean UI and efficient backend systems.  
+Currently working on full-stack projects and improving my problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+- Frontend: Next.js, React.js, Tailwind CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB
+- Tools: Git, GitHub, Postman
+
+---
+
+## 📌 Projects
+
+### 🔹 Student Management System
+A full-stack web application for managing student data with role-based authentication.
+
+**Features:**
+- Student & Principal login
+- Dashboard with profile management
+- Secure authentication (JWT)
+- Image upload support
+
+**Tech Stack:** Next.js, Node.js, Express, MongoDB  
+
+🔗 GitHub Repo: (add your link)  
+🔗 Live Demo: (add your deployed link)
+
+---
+
+### 🔹 Job Tracker App
+Track job applications and manage application status efficiently.
+
+**Features:**
+- Add, update, delete applications
+- Status tracking (Applied, Interview, Rejected)
+- Clean UI dashboard
+
+🔗 GitHub Repo: (add link)  
+
+---
+
+### 🔹 API Based App
+A project demonstrating API fetching and dynamic UI rendering.
+
+🔗 GitHub Repo: (add link)
+
+---
+
+## 📊 GitHub Stats
+<!-- You can add GitHub stats later using github-readme-stats -->
+
+---
+
+## 📫 Connect with Me
+- LinkedIn: (add your link)
+- Email: dhruvsahu840@gmail.com
+
+---
+
+⭐ I’m currently looking for internship or entry-level opportunities.  
