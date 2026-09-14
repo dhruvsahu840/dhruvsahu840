@@ -1,6 +1,6 @@
 # Hi, I'm Dhruv Sahu 👋
 
-💻 Full Stack Developer | HTML | CSS | Javascript | React.js | Next.js | Node.js | Express.js | MongoDB | SQL
+💻 Full Stack Developer | HTML | CSS | Javascript | Typescript | React.js | Next.js | Node.js | Express.js | MongoDB | SQL
 📍 India  
 
 I’m a passionate developer focused on building real-world web applications with clean UI and efficient backend systems.  
